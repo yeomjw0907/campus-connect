@@ -1,0 +1,21 @@
+{
+  "name": "Campus Connect",
+  "short_name": "CampusConnect",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f7f9fb",
+  "theme_color": "#006876",
+  "description": "차세대 학생 창업가와 개발자를 육성하는 커뮤니티",
+  "icons": [
+    {
+      "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzAwNjg3NiI+PHBhdGggZD0iTTEyIDJMMSAyMWgyMmwtMTEtMTl6Ii8+PC9zdmc+",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzAwNjg3NiI+PHBhdGggZD0iTTEyIDJMMSAyMWgyMmwtMTEtMTl6Ii8+PC9zdmc+",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ]
+}
